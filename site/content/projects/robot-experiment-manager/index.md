@@ -1,3 +1,4 @@
+
 ---
 title: "Robot Experiment Manager"
 date: 2026-12-15T10:00:00+09:00
@@ -44,4 +45,25 @@ Through this project, I practiced structuring a full-stack web application, conn
 
 ## Technologies Used
 
-React, Vite, Firebase Authentication, Cloud Firestore, Node.js, Express, Firebase Admin SDK, JavaScript
+React, Vite, Firebase Authentication, Cloud Firestore, Node.js, Express, Firebase Admin SDK, JavaScript.
+
+## Project Screenshots
+
+### Login
+![Login](/images/projects/login.webp)
+
+### Dashboard
+![Dashboard](/images/projects/dashboard.webp)
+
+### Experiment Management
+![Experiments](/images/projects/experiments.webp)
+
+### Create New Experiment
+![New Experiment](/images/projects/new-experiment.webp)
+
+### Results
+![Results](/images/projects/results.webp)
+
+## Project Report
+
+[View Robot Experiment Manager Project Report (PDF)](/reports/robot-experiment-manager-report.pdf)
