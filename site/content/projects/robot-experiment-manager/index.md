@@ -1,4 +1,4 @@
-
+﻿
 ---
 title: "Robot Experiment Manager"
 date: 2026-12-15T10:00:00+09:00
@@ -50,20 +50,21 @@ React, Vite, Firebase Authentication, Cloud Firestore, Node.js, Express, Firebas
 ## Project Screenshots
 
 ### Login
-![Login](/images/projects/login.webp)
+![Login](/images/projects/robot-experiment-manager/login.webp)
 
 ### Dashboard
-![Dashboard](/images/projects/dashboard.webp)
+![Dashboard](/images/projects/robot-experiment-manager/dashboard.webp)
 
 ### Experiment Management
-![Experiments](/images/projects/experiments.webp)
+![Experiments](/images/projects/robot-experiment-manager/experiments.webp)
 
 ### Create New Experiment
-![New Experiment](/images/projects/new-experiment.webp)
+![New Experiment](/images/projects/robot-experiment-manager/new-experiment.webp)
 
 ### Results
-![Results](/images/projects/results.webp)
+![Results](/images/projects/robot-experiment-manager/results.webp)
 
 ## Project Report
 
 [View Robot Experiment Manager Project Report (PDF)](/reports/robot-experiment-manager-report.pdf)
+

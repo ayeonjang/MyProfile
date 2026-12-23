@@ -48,15 +48,25 @@ AC-3 successfully solved the tested 15×15 puzzle within 0.136 seconds, while th
 
 The following images show visual materials from the Nonogram CSP Solver project.
 
-images/nonogram1.png
+## Project Screenshots
 
+### Trace Viewer
+![Trace Viewer](/images/projects/nonogram/nonogram-trace-viewer.webp)
 
+### 17×17 Puzzle Solution
+![17x17 Puzzle Solution](/images/projects/nonogram/nonogram-solution-17x17.webp)
 
-images/nonogram2.png
+### Heart Puzzle - Step 2
+![Heart Puzzle Step 2](/images/projects/nonogram/nonogram-heart-step2.webp)
 
+### Heart Puzzle - Step 3
+![Heart Puzzle Step 3](/images/projects/nonogram/nonogram-heart-step3.webp)
 
+### Heart Puzzle - Step 4
+![Heart Puzzle Step 4](/images/projects/nonogram/nonogram-heart-step4.webp)
 
-images/nonogram3.png
+### Variable State Viewer
+![Variable State Viewer](/images/projects/nonogram/nonogram-variable-state.webp)
 
 
 
